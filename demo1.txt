@@ -1,6 +1,6 @@
-game list
-1.RDR
-2.God of war
-3.GTA
-4.POP
+list
+1.WWE
+2.God hand
+3.GTA 6
+4.POP SOT
 5.Genshin Impact
